@@ -37,8 +37,8 @@ running on Android and iOS; it powers my games Digital Soccer and Racing Garage.
 | Project | |
 |---|---|
 | [**msAEngine**](https://github.com/mehmetsadikakyol/msAEngine-public) | C++ / OpenGL ES game engine: renderer, PBR shaders, PhysX physics, GUI, sound |
-| [**Digital Soccer**](https://github.com/mehmetsadikakyol/DigitalSoccer-public) | 3D free-kick football game on msAEngine, cross-platform online multiplayer — [Google Play](https://play.google.com/store/apps/details?id=com.digitaldash.digitalsoccer) |
-| [**Racing Garage**](https://github.com/mehmetsadikakyol/RacingGarage-public) | 3D racing game on msAEngine with PhysX vehicle physics — [Google Play](https://play.google.com/store/apps/details?id=com.digitaldash.racinggarage) |
+| [**Digital Soccer**](https://github.com/mehmetsadikakyol/DigitalSoccer-public) | 3D free-kick football game on msAEngine, cross-platform online multiplayer — [App Store](https://apps.apple.com/us/app/digital-soccer/id1153391617) · [Google Play](https://play.google.com/store/apps/details?id=com.digitaldash.digitalsoccer) |
+| [**Racing Garage**](https://github.com/mehmetsadikakyol/RacingGarage-public) | 3D racing game on msAEngine with PhysX vehicle physics — [App Store](https://apps.apple.com/us/app/racing-garage/id1087558295) · [Google Play](https://play.google.com/store/apps/details?id=com.digitaldash.racinggarage) |
 | [**Yuna**](https://github.com/mehmetsadikakyol/Yuna) | iOS AI companion: SwiftUI app embedding Unity, 3D avatar with lip sync and facial expressions, voice conversation |
 | [**ASOReach**](https://github.com/mehmetsadikakyol/asoreach) | App Store Optimization tool on Cloudflare Workers + AWS Lambda |
 
@@ -46,9 +46,9 @@ running on Android and iOS; it powers my games Digital Soccer and Racing Garage.
 
 | Product | |
 |---|---|
-| [**SpellSteel**](https://spellsteel.com) | Online collectible card game (Unity) for WebGL, Steam, iOS and Android — [Google Play](https://play.google.com/store/apps/details?id=com.digitaldash.spellsteel). A client code excerpt is [public](https://github.com/mehmetsadikakyol/SpellSteel). |
+| [**SpellSteel**](https://spellsteel.com) | Online collectible card game (Unity) for WebGL, Steam, iOS and Android — [spellsteel.com](https://spellsteel.com) · [Steam](https://store.steampowered.com/app/5020290/Spellsteel/) · [App Store](https://apps.apple.com/us/app/spellsteel/id6802846874) · [Google Play](https://play.google.com/store/apps/details?id=com.digitaldash.spellsteel). A client code excerpt is [public](https://github.com/mehmetsadikakyol/SpellSteel). |
 | [**VGE**](https://clipitvideo.com) | My own mobile video effects render engine |
-| [**Clipit**](https://clipitvideo.com) | Video editor built on VGE |
+| [**Clipit**](https://clipitvideo.com) | Video editor built on VGE — [clipitvideo.com](https://clipitvideo.com) · [App Store](https://apps.apple.com/app/id1562464714) |
 
 The full SpellSteel, VGE and Clipit repositories are private. I'm happy to grant read-only access; just send me your GitHub username.
 
